@@ -62,9 +62,9 @@
    <text xml:space="preserve">
 <body>
 <div type="edition" xml:lang="ocm-Latn" rendition="class:83233 maturity:83213">            
-            <p><lb n="1"/><g ref="sym:doubleBar" type="punctuation">.</g> <g ref="sym:circle" type="symbol">*</g> <g ref="sym:doubleBar" type="punctuation">.</g> di śaka-rāja <num value="975">975</num> <g ref="sym:doubleBar" type="punctuation">.</g> niy· kāla yām̃ pom̃ ku
-<lb n="2"/>śrī parameśvaravarmmadeva ra punaḥ yām̃ mañjū<unclear>va</unclear>r·
-<lb n="3"/><unclear>du</unclear>nan· ra vuḥ Urām̃ ṅan· samasta sanaṅgūm̃ tūm̃ pūrvva-kāla mulaṅ·</p>
+            <p><lb n="1"/><g ref="sym:doubleBar" type="punctuation">.</g> <g ref="sym:circle" type="symbol">*</g> <g ref="sym:doubleBar" type="punctuation">.</g> di śaka-rāja <num value="975">975</num> <g ref="sym:doubleBar" type="punctuation">.</g> niy· kāla yām̆ pom̆ ku
+<lb n="2"/>śrī parameśvaravarmmadeva ra punaḥ yām̆ mañjū<unclear>va</unclear>r·
+<lb n="3"/><unclear>du</unclear>nan· ra vuḥ Urām̆ ṅan· samasta sanaṅgūm̆ tūm̆ pūrvva-kāla mulaṅ·</p>
 </div>
 <div type="apparatus">
 <listApp>
@@ -82,11 +82,11 @@
 <rdg source="bib:Schweyer2009_01"><gap reason="illegible" unit="character" quantity="1"/>ṅan· vuḥ</rdg>
 </app>	
 <app loc="3">
-	<lem>Urām̃</lem>
+	<lem>Urām̆</lem>
 	<rdg source="bib:Schweyer2009_01">jarāda</rdg>
 </app>
 <app loc="3">
-	<lem>sanaṅgūm̃</lem>
+	<lem>sanaṅgūm̆</lem>
 	<rdg source="bib:Schweyer2009_01">sada<unclear cert="low">ṇḍū</unclear></rdg>
 </app>
 </listApp>

@@ -94,7 +94,7 @@
              <l n="a" enjamb="yes">rudrasya sam̐stutir iyam̐ <unclear>ph</unclear>ala<unclear>kā</unclear><!-- sapi2argr. Sur ce (ph)ala(kā): L'on pourrait aussi lire malatā, dhalatā. De plus, il semblerait qu'un marqueur de voyelle -ai ait été gravé au dessus du kā/tā mais de manière très légère.-->maṇavā<g ref="sym:floret" type="punctuation">.</g></l>
              <l n="b"><lb n="A12"/><unclear>thā</unclear><!-- sapi2argr à la place de thā on pourrait lire deux aksara. OU entre thā et rā, il semblerait y avoir un autre aksara. --> rāja-paṇḍita-<unclear>bh</unclear>r̥tavasum<!--sapi2argr ou kr̥tavasum? --> iva <unclear>da</unclear> pravaktum·<g ref="sym:bullet-middle" type="punctuation">.</g></l>
              <l n="c"><unclear>kṣ</unclear>īreṇa miśritapa<unclear>ya</unclear>ḥ <lb n="A13"/> <seg type="aksara"><seg type="component" subtype="body"><gap reason="illegible" quantity="1" unit="component"/></seg>i</seg> <seg met="-+-++"><gap reason="lost" quantity="5" unit="character"/></seg><g ref="sym:bullet-middle" type="punctuation">.</g></l>
-             <l n="d">na <seg met="+-+---+--+-+"><gap reason="lost" quantity="12" unit="character"/></seg> jāt·<g ref="sym:floret" type="punctuation">.</g><!-- sapi2argr n(ām)am̃(candra bindu) CiCe CCuCi {6} (vā)jāt· --></l>
+             <l n="d">na <seg met="+-+---+--+-+"><gap reason="lost" quantity="12" unit="character"/></seg> jāt·<g ref="sym:floret" type="punctuation">.</g><!-- sapi2argr n(ām)am̆(candra bindu) CiCe CCuCi {6} (vā)jāt· --></l>
            </lg>
            <!-- numérotation des lignes B1-B3? Il y a-t-il vraiment une ligne B1 aussi de B2? -->
            <ab><milestone type="pagelike" unit="face" n="B"/><lb n="B1"/><gap reason="lost" quantity="25" unit="character" precision="low"/></ab>
@@ -150,7 +150,7 @@
             </p>
             <p xml:lang="ocm-Latn">
             niy· dom̐ hum<supplied reason="lost">ā yāṅ·</supplied>
-            <lb n="C5"/>pov· ku mahārudra<g ref="sym:bullet-middle" type="punctuation">.</g> gasam̃k· yop· pov· vañā<supplied reason="lost">k</supplied> <gap reason="lost" quantity="4" unit="character" precision="low"/>
+            <lb n="C5"/>pov· ku mahārudra<g ref="sym:bullet-middle" type="punctuation">.</g> gasam̆k· yop· pov· vañā<supplied reason="lost">k</supplied> <gap reason="lost" quantity="4" unit="character" precision="low"/>
             <lb n="C6"/><gap reason="lost" quantity="3" unit="character"/>tye tra vihārake<g ref="sym:bullet-middle" type="punctuation">.</g> pov· jlet· pagā<unclear>r· tapaḥ</unclear> <gap reason="illegible" quantity="2" unit="character"/><gap reason="lost" quantity="5" unit="character" precision="low"/>
             <lb n="C7"/><gap reason="lost" quantity="3" unit="character"/>ttavān· <unclear>A</unclear>ka<unclear>n</unclear>au <gap reason="illegible" quantity="1" unit="character"/> <seg type="aksara"><seg type="component" subtype="body"><gap reason="illegible" quantity="1" unit="component"/></seg>au</seg> <gap reason="illegible" quantity="4" unit="character"/>n<unclear>d</unclear>r <gap reason="illegible" quantity="2" unit="character"/> vyā <gap reason="lost" quantity="6" unit="character" precision="low"/>
           </p>
@@ -159,20 +159,20 @@
             </p>
             <p xml:lang="ocm-Latn"><gap reason="lost" quantity="5" unit="character" precision="low"/>
             <lb n="C9"/><gap reason="lost" quantity="1" unit="character"/>k· <gap reason="illegible" quantity="2" unit="character"/>r· pvak·<!-- sapi2argr sur la pierre, je lis svak· --> <unclear>taṁl· ja</unclear>k· <gap reason="illegible" quantity="2" unit="character"/> <unclear>taṁl·</unclear> <gap reason="lost" quantity="1" unit="character"/><unclear>da taṁ</unclear>l· ha<unclear>jai</unclear> <gap reason="lost" quantity="5" unit="character" precision="low"/><!-- sapi2argr à la place de:  pvak· {2 akṣ.}k· {5 akṣ.}l· ha(jai) {4/5 akṣ.} -->
-            <lb n="C10"/>na<unclear>ḥ</unclear><!-- sapi2argra: ajout --> <gap reason="illegible" quantity="7" unit="character"/> kāla vanuḥ yām̃ pu pov· ku śrī ja<supplied reason="lost">yasiṅhavarmmadeva</supplied>
+            <lb n="C10"/>na<unclear>ḥ</unclear><!-- sapi2argra: ajout --> <gap reason="illegible" quantity="7" unit="character"/> kāla vanuḥ yām̆ pu pov· ku śrī ja<supplied reason="lost">yasiṅhavarmmadeva</supplied>
             <lb n="C11"/><supplied reason="lost">Avi</supplied><unclear>sta ma</unclear>sin nan· kā vuḥ di yāṅ pov ku śrī mahārudra<gap reason="lost" quantity="5" unit="character" precision="low"/>
             <lb n="C12"/><unclear>katutau</unclear>l· Ajauñ·<!-- sapi2argr à la place de Ajauk --> Andāt·<!--sapi2argr je ne crois pas trop à cette lecture, sans pouvoir en proposer une autre. sdāt? Adāt? --> <unclear>n</unclear>iy<unclear>·</unclear> <gap reason="illegible" quantity="9" unit="character"/><milestone type="pagelike" unit="face" n="D"/>
             <lb n="D1"/><gap reason="lost" quantity="25" unit="character" precision="low"/>
             <lb n="D2"/><gap reason="lost" quantity="25" unit="character" precision="low"/>
             <lb n="D3"/><gap reason="lost" quantity="25" unit="character" precision="low"/>
             <lb n="D4"/><supplied reason="lost">urāṅ· ta</supplied>paḥ viśeṣa nan· trā vela k<unclear>āṁm</unclear>it·<!-- sapi2argr doute sur cette lecture. ka..cit·? --> yajamāna <unclear>ha</unclear><gap reason="lost" quantity="2" unit="character"/>
-            <lb n="D5"/><gap reason="lost" quantity="3" unit="character"/> <unclear>vā</unclear> hulun· yām̃ nau pamauṅ· Anavasta si Urāṅ· kā Aṅgap· di hu<lb n="D6" break="no"/><supplied reason="lost">mā yām̃</supplied> pov· ku sinim̃ knā si Urāṅ· tapaḥ viśeṣa nan· suvāk· di pu pom̃ ta<lb n="D7" break="no"/><supplied reason="lost">na rayā</supplied> sakalarājādhirāja sim̃ ra thuv· si tatap· tuy· matandāḥ si <unclear>U</unclear><lb n="D8" break="no"/><supplied reason="lost">rāṅ·</supplied> <gap reason="lost" quantity="2" unit="character"/> <unclear>na</unclear> yām̃ pom̃ ku sinim̃ tuy yathākrama Anatat· Oḥ jem̃ si paka
-            <lb n="D9"/><gap reason="lost" quantity="3" unit="character"/> Artha sidaḥ yajamāna yām̃ pu yajo<unclear>gg</unclear>ā nan· pūtra<g ref="sym:bullet-middle" type="punctuation">.</g> ya <gap reason="lost" quantity="2" unit="character" precision="low"/>
-            <lb n="D10"/><gap reason="lost" quantity="3" unit="character"/> yā dhātu<g ref="sym:bullet-middle" type="punctuation">.</g> Urām̃ nan· pūjā yām̃ nan· Urām̃ nan· sidaḥ yajamā<lb n="D11" break="no"/><supplied reason="lost">na</supplied> <gap reason="lost" quantity="2" unit="character"/> pi ca<g ref="sym:bullet-middle" type="punctuation">.</g> so mr̥dūni kulāni so gap· dharmma sā drim̃ dvā drim̃ vañā<lb n="D12" break="no"/><supplied reason="lost">k·</supplied><!-- sapi2argr vanā[k·]: ajout --> <gap reason="lost" quantity="3" unit="character"/> <unclear>mira</unclear> yuṣmābhiḥ <unclear>knā</unclear> rupo<!--sapi2argr à la place de (su)rupo. --> Imaiṅ <!-- à la place de Imauḥ--> svabhāva ta cim̃ <unclear>la</unclear><!-- sapi2argr ta cim̃ (la): au lieu de (ta)...... --><gap reason="lost" quantity="2" unit="character"/>
-            <lb n="D13"/><gap reason="lost" quantity="11" unit="character"/><g ref="sym:bar" type="punctuation">.</g> <unclear>satā</unclear>ṅ· ka <unclear>c</unclear>im̃<!-- sapi2argr au lieu de kami --> kā vuḥ yām̃ <unclear>pu</unclear>
-            <lb n="D14"/><gap reason="lost" quantity="9" unit="character"/>ṅ· <unclear>p</unclear>una nim̃<!-- sapi2argr ṅ· (p)una nim̃: ajout --> <gap reason="illegible" quantity="2" unit="character"/> <unclear>n</unclear>iy· loka nim̃<!-- sapi2argr au lieu de loka ni --><g ref="sym:bullet-middle" type="punctuation">.</g>
+            <lb n="D5"/><gap reason="lost" quantity="3" unit="character"/> <unclear>vā</unclear> hulun· yām̆ nau pamauṅ· Anavasta si Urāṅ· kā Aṅgap· di hu<lb n="D6" break="no"/><supplied reason="lost">mā yām̆</supplied> pov· ku sinim̆ knā si Urāṅ· tapaḥ viśeṣa nan· suvāk· di pu pom̆ ta<lb n="D7" break="no"/><supplied reason="lost">na rayā</supplied> sakalarājādhirāja sim̆ ra thuv· si tatap· tuy· matandāḥ si <unclear>U</unclear><lb n="D8" break="no"/><supplied reason="lost">rāṅ·</supplied> <gap reason="lost" quantity="2" unit="character"/> <unclear>na</unclear> yām̆ pom̆ ku sinim̆ tuy yathākrama Anatat· Oḥ jem̆ si paka
+            <lb n="D9"/><gap reason="lost" quantity="3" unit="character"/> Artha sidaḥ yajamāna yām̆ pu yajo<unclear>gg</unclear>ā nan· pūtra<g ref="sym:bullet-middle" type="punctuation">.</g> ya <gap reason="lost" quantity="2" unit="character" precision="low"/>
+            <lb n="D10"/><gap reason="lost" quantity="3" unit="character"/> yā dhātu<g ref="sym:bullet-middle" type="punctuation">.</g> Urām̆ nan· pūjā yām̆ nan· Urām̆ nan· sidaḥ yajamā<lb n="D11" break="no"/><supplied reason="lost">na</supplied> <gap reason="lost" quantity="2" unit="character"/> pi ca<g ref="sym:bullet-middle" type="punctuation">.</g> so mr̥dūni kulāni so gap· dharmma sā drim̆ dvā drim̆ vañā<lb n="D12" break="no"/><supplied reason="lost">k·</supplied><!-- sapi2argr vanā[k·]: ajout --> <gap reason="lost" quantity="3" unit="character"/> <unclear>mira</unclear> yuṣmābhiḥ <unclear>knā</unclear> rupo<!--sapi2argr à la place de (su)rupo. --> Imaiṅ <!-- à la place de Imauḥ--> svabhāva ta cim̆ <unclear>la</unclear><!-- sapi2argr ta cim̆ (la): au lieu de (ta)...... --><gap reason="lost" quantity="2" unit="character"/>
+            <lb n="D13"/><gap reason="lost" quantity="11" unit="character"/><g ref="sym:bar" type="punctuation">.</g> <unclear>satā</unclear>ṅ· ka <unclear>c</unclear>im̆<!-- sapi2argr au lieu de kami --> kā vuḥ yām̆ <unclear>pu</unclear>
+            <lb n="D14"/><gap reason="lost" quantity="9" unit="character"/>ṅ· <unclear>p</unclear>una nim̆<!-- sapi2argr ṅ· (p)una nim̆: ajout --> <gap reason="illegible" quantity="2" unit="character"/> <unclear>n</unclear>iy· loka nim̆<!-- sapi2argr au lieu de loka ni --><g ref="sym:bullet-middle" type="punctuation">.</g>
             <lb n="D15"/><gap reason="lost" quantity="7" unit="character"/><unclear>ka</unclear> <gap reason="illegible" quantity="1" unit="character"/>ci<unclear>t</unclear>· <gap reason="illegible" quantity="2" unit="character"/> kā<unclear>rā</unclear>na tuy· <unclear>su</unclear>bhāva <unclear>ka</unclear><!-- sapi2argr toute cette ligne est un ajout. -->
-            <lb n="D16"/><gap reason="lost" quantity="4" unit="character"/> nan· <gap reason="illegible" quantity="3" unit="character"/> <unclear>jem̃</unclear><!-- ajout--> <gap reason="illegible" quantity="1" unit="character"/> <unclear>jā</unclear>m̃ rac· dharma<unclear>lagapi go</unclear><!-- sapi2argr lagapi go: revoir cette lecture. -->
+            <lb n="D16"/><gap reason="lost" quantity="4" unit="character"/> nan· <gap reason="illegible" quantity="3" unit="character"/> <unclear>jem̆</unclear><!-- ajout--> <gap reason="illegible" quantity="1" unit="character"/> <unclear>jā</unclear>m̆ rac· dharma<unclear>lagapi go</unclear><!-- sapi2argr lagapi go: revoir cette lecture. -->
             </p>
          </div>
          <div type="apparatus">
@@ -219,11 +219,11 @@
                      <rdg source="bib:Griffiths+al2012_01">Ajauk·</rdg>
                   </app>
                   <app loc="D13">
-                     <lem>ka <unclear>c</unclear>im̃</lem>
+                     <lem>ka <unclear>c</unclear>im̆</lem>
                      <rdg source="bib:Griffiths+al2012_01">kami</rdg>
                   </app>
                   <app loc="D14">
-                     <lem>loka nim̃</lem>
+                     <lem>loka nim̆</lem>
                      <rdg source="bib:Griffiths+al2012_01">loka ni</rdg>
                   </app>
                   <app loc="D15">
@@ -231,8 +231,8 @@
                      <rdg source="bib:Griffiths+al2012_01"><gap reason="illegible" quantity="1" unit="line"/></rdg>
                   </app>
                   <app loc="D16">
-                     <lem>nan· <gap reason="illegible" quantity="3" unit="character"/> <unclear>jem̃</unclear><!-- ajout--> <gap reason="illegible" quantity="1" unit="character"/> <unclear>jā</unclear>m̃</lem>
-                     <rdg source="bib:Griffiths+al2012_01">nan· <gap reason="illegible" quantity="3" unit="character"/> <unclear>jā</unclear>m̃</rdg>
+                     <lem>nan· <gap reason="illegible" quantity="3" unit="character"/> <unclear>jem̆</unclear><!-- ajout--> <gap reason="illegible" quantity="1" unit="character"/> <unclear>jā</unclear>m̆</lem>
+                     <rdg source="bib:Griffiths+al2012_01">nan· <gap reason="illegible" quantity="3" unit="character"/> <unclear>jā</unclear>m̆</rdg>
                   </app>
                </listApp>
          </div>
@@ -256,7 +256,7 @@
             <p n="B16">Śrī Mahārudradeva abides by our devotion <gap reason="lost"/></p>
             <p n="C1-C4"><gap reason="lost"/> a complete <supplied reason="subaudible">fiscal</supplied> exemption <gap reason="lost"/> He gave it to Śrī Mahārudra.</p>
             <p n="C4-C5">All these are the rice fields of my lord the god Mahārudra:</p>
-            <p n="C5-C6"><foreign>gasam̃k yop pov</foreign> many <gap reason="lost"/> for the <gap reason="lost"/> in this monastery.</p>
+            <p n="C5-C6"><foreign>gasam̆k yop pov</foreign> many <gap reason="lost"/> for the <gap reason="lost"/> in this monastery.</p>
             <p n="C6-C7"><foreign>pov jlet</foreign> of the enclosure <gap reason="lost"/> he gave <gap reason="lost"/></p>
             <p n="C7-C8"><gap reason="lost"/> gave <gap reason="lost"/> to Śrī Mahārudra in order to stimulate the true <foreign>dharma</foreign>.</p>
             <p n="C9-C11"><gap reason="lost"/> citadel <gap reason="lost"/> at the time of the gift by his majesty milord Śrī Jayasiṁhavarmadeva of all that <foreign>pin</foreign>, he gave it to my lord the god Śrī Mahārudrā <gap reason="lost"/></p>

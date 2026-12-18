@@ -171,17 +171,17 @@
             <ab><milestone type="pagelike" unit="face" n="C"/><lb n="C01"/>namaḥ sarvvatām <gap reason="illegible" quantity="4" unit="character"/></ab><!--sapi2argr Ici ce n'est pas tout à fait ça. Finot a semblé ne pas réussir à proposer de lecture au delà de sarva. On pourrait songer lire °tām dravide ; °tām draviṅa (bien que le terme pour richesse soit draviṇa) -->
             <p xml:lang="ocm-Latn">
               <lb n="C1"/>Ājñā yāṅ· pu pov· ku śrī jayasiṅhavarmma<lb n="C2" break="no"/>deva kā vriy· yāṅ· pu pov· ku śrīndraparame<lb n="C3" break="no"/>śvara yāṅ· pu pov· ku śri har<choice><sic>amo</sic><corr>omā</corr></choice>devī yāṅ· pu
-              <lb n="C4"/>pov· ku śrī rudraparameśvara yāṅ· pu pov· ku śrī ru<lb n="C5" break="no"/>dramoma tandāḥ <!--sapi2argr Ici, Finot lit tandāy, et une note du rtf dit que Huber corrige en matandās. Pour ma part je lis le "dāḥ" final. De même, Finot propose de corriger : rudramoma en Rudromā. Ne sachant pas si le "ma" va avec Rudramo, ou avec tandāḥ, je n'ai pas encore apporté de correction.--> sarvvakarādāna<g ref="sym:bullet-middle" type="punctuation">.</g> ya siy· Urā<lb n="C6" break="no"/>ṅ nāma mavriy· Urāṅ· kluñ· yāṅ· pov· ku si niy·<!--sapi2argr Ici, Finot lit "niḥ"--> A<lb n="C7" break="no"/>tha vā trā top· dravya yām̃ pov· ku si niy· Urām̃ nan· sidaḥ <!--sapi2argr Pour yām̃ comme pour Urām̃, Finot note un ṅ final à la place du m̃.-->
+              <lb n="C4"/>pov· ku śrī rudraparameśvara yāṅ· pu pov· ku śrī ru<lb n="C5" break="no"/>dramoma tandāḥ <!--sapi2argr Ici, Finot lit tandāy, et une note du rtf dit que Huber corrige en matandās. Pour ma part je lis le "dāḥ" final. De même, Finot propose de corriger : rudramoma en Rudromā. Ne sachant pas si le "ma" va avec Rudramo, ou avec tandāḥ, je n'ai pas encore apporté de correction.--> sarvvakarādāna<g ref="sym:bullet-middle" type="punctuation">.</g> ya siy· Urā<lb n="C6" break="no"/>ṅ nāma mavriy· Urāṅ· kluñ· yāṅ· pov· ku si niy·<!--sapi2argr Ici, Finot lit "niḥ"--> A<lb n="C7" break="no"/>tha vā trā top· dravya yām̆ pov· ku si niy· Urām̆ nan· sidaḥ <!--sapi2argr Pour yām̆ comme pour Urām̆, Finot note un ṅ final à la place du m̆.-->
               <lb n="C8"/>Adhamapuruṣa Annan· ñū lavuḥ di mahāraurava naraka<g ref="sym:bullet-middle-hollow" type="punctuation">.</g> Api
-              <lb n="C9"/>ca<g ref="sym:bullet-middle" type="punctuation">.</g> ya sim̃ Urām̃ nāma pasyāṁ yām̃ pom̃ ku si nim̃ Athavā<gap reason="illegible" quantity="1" unit="character"/>ḥ <!--sapi2argr : Ici, Finot ne semble pas avoir relevé le signe suivi d'un visarga. Il a juste translittéré "Athavā top". Quel est ce signe ? S'agirait-il d'un ai inhabituel ? D'un deuxième ā long, accolé au vā, et donc d'une erreur du scribe ?-->
-              <!--sapi2argr : Deuxième remarque : il semblerait ici que le scribe ait fait un très grand usage de l'anusvara candra. Corriger le pom̃ en pov· ?--> top· dravya
-              <lb n="C10"/>yām̃ pov· ku si niy· Urām̃ nan·  sidaḥ Uttamapuruṣa nau svarggā<lb n="C11" break="no"/>pavargga<g ref="sym:bullet-middle-hollow" type="punctuation">.</g> kevala yām̃ pov· ku si nim̃ prayojana van drim̃ Udakā<lb n="C12" break="no"/>nta sā ja pov·<g ref="sym:bullet-middle-hollow" type="punctuation">.</g> nim̃ kuv· lyaṅ· rājakula karumviy· rajan· pu<lb n="C13" break="no"/>ṇya nim̃ pyoḥ di loka nim̃<g ref="sym:bullet-middle-hollow" type="punctuation">.</g> siy· Urām̃ viśeṣa nāma pasyāṁ puṇya nim̃
-              <lb n="C14"/>kintu yām̃ yam̃ thuv· guṇa nan·<g ref="sym:bullet-middle-hollow" type="punctuation">.</g> kuv· karumvim̃ kukuḥ yām̃ pu pom̃ ku parameśvara<g ref="sym:floret" type="punctuation">.</g><milestone type="pagelike" unit="face" n="D"/>
+              <lb n="C9"/>ca<g ref="sym:bullet-middle" type="punctuation">.</g> ya sim̆ Urām̆ nāma pasyāṁ yām̆ pom̆ ku si nim̆ Athavā<gap reason="illegible" quantity="1" unit="character"/>ḥ <!--sapi2argr : Ici, Finot ne semble pas avoir relevé le signe suivi d'un visarga. Il a juste translittéré "Athavā top". Quel est ce signe ? S'agirait-il d'un ai inhabituel ? D'un deuxième ā long, accolé au vā, et donc d'une erreur du scribe ?-->
+              <!--sapi2argr : Deuxième remarque : il semblerait ici que le scribe ait fait un très grand usage de l'anusvara candra. Corriger le pom̆ en pov· ?--> top· dravya
+              <lb n="C10"/>yām̆ pov· ku si niy· Urām̆ nan·  sidaḥ Uttamapuruṣa nau svarggā<lb n="C11" break="no"/>pavargga<g ref="sym:bullet-middle-hollow" type="punctuation">.</g> kevala yām̆ pov· ku si nim̆ prayojana van drim̆ Udakā<lb n="C12" break="no"/>nta sā ja pov·<g ref="sym:bullet-middle-hollow" type="punctuation">.</g> nim̆ kuv· lyaṅ· rājakula karumviy· rajan· pu<lb n="C13" break="no"/>ṇya nim̆ pyoḥ di loka nim̆<g ref="sym:bullet-middle-hollow" type="punctuation">.</g> siy· Urām̆ viśeṣa nāma pasyāṁ puṇya nim̆
+              <lb n="C14"/>kintu yām̆ yam̆ thuv· guṇa nan·<g ref="sym:bullet-middle-hollow" type="punctuation">.</g> kuv· karumvim̆ kukuḥ yām̆ pu pom̆ ku parameśvara<g ref="sym:floret" type="punctuation">.</g><milestone type="pagelike" unit="face" n="D"/>
               <lb n="D1"/><gap reason="lost" quantity="9" unit="character" precision="low"/><supplied reason="lost">ā</supplied>jñā tasya<gap reason="lost" quantity="14" unit="character" precision="low"/>
-              <lb n="D2"/><gap reason="lost" quantity="9" unit="character" precision="low"/>ma Anan· nan <!--sapi2argr Ici, Finot lit masan· nan·--> driy· yām̃ pov· ku di yāṅ·<g ref="sym:bullet-middle" type="punctuation">.</g> sim̃ Urām̃ yām̃ pama<!--sapi2argr Ici j'ai l'impression que même si Finot s'arrête à la translittération de yām̃, on peut distinguer après deux autre caractères. J'ai mis "pama" sans certitude.--><lb n="D3" break="no"/><gap reason="lost" quantity="7" unit="character" precision="low"/>samū nan· Urām̃ nan· sa juy· pāpa kuv· tra pāpa gotra kuv·
-              <lb n="D4"/>tra pāpa sakala satva Aviḥ tra velayaḥ Urām̃ nan· tuy· panatijñā yāṅ·
-              <lb n="D5"/>pov· ku śrī jayasiṅhavarmmadeva maddan· kuv· lyaṅ rājakula Urām̃ nan· sidaḥ vuv· dha
-              <lb n="D6"/><gap reason="illegible" quantity="1" unit="character" precision="low"/>sidaḥ sadhikam aviśeṣaṇa rim̃ ya doṁ Urām̃ vañāt· tmuv· svarggāpavargga<g ref="sym:floret" type="punctuation">.</g>
+              <lb n="D2"/><gap reason="lost" quantity="9" unit="character" precision="low"/>ma Anan· nan <!--sapi2argr Ici, Finot lit masan· nan·--> driy· yām̆ pov· ku di yāṅ·<g ref="sym:bullet-middle" type="punctuation">.</g> sim̆ Urām̆ yām̆ pama<!--sapi2argr Ici j'ai l'impression que même si Finot s'arrête à la translittération de yām̆, on peut distinguer après deux autre caractères. J'ai mis "pama" sans certitude.--><lb n="D3" break="no"/><gap reason="lost" quantity="7" unit="character" precision="low"/>samū nan· Urām̆ nan· sa juy· pāpa kuv· tra pāpa gotra kuv·
+              <lb n="D4"/>tra pāpa sakala satva Aviḥ tra velayaḥ Urām̆ nan· tuy· panatijñā yāṅ·
+              <lb n="D5"/>pov· ku śrī jayasiṅhavarmmadeva maddan· kuv· lyaṅ rājakula Urām̆ nan· sidaḥ vuv· dha
+              <lb n="D6"/><gap reason="illegible" quantity="1" unit="character" precision="low"/>sidaḥ sadhikam aviśeṣaṇa rim̆ ya doṁ Urām̆ vañāt· tmuv· svarggāpavargga<g ref="sym:floret" type="punctuation">.</g>
             </p>
          </div>
          <div type="apparatus">
@@ -207,83 +207,83 @@
                      <rdg source="bib:Finot1904_01">niḥ</rdg>
                  </app>
                  <app loc="C7">
-                     <lem>yām̃</lem>
+                     <lem>yām̆</lem>
                      <rdg source="bib:Finot1904_01">yāṅ</rdg>
                  </app>
                  <app loc="C7">
-                     <lem>Urām̃</lem>
+                     <lem>Urām̆</lem>
                      <rdg source="bib:Finot1904_01">Urāṅ</rdg>
                  </app>
                  <app loc="C9">
-                     <lem>sim̃</lem>
+                     <lem>sim̆</lem>
                      <rdg source="bib:Finot1904_01">sei</rdg>
                  </app>
                  <app loc="C9">
-                     <lem>Urām̃</lem>
+                     <lem>Urām̆</lem>
                      <rdg source="bib:Finot1904_01">Urāṅ</rdg>
                  </app>
                  <app loc="C9">
-                     <lem>yām̃</lem>
+                     <lem>yām̆</lem>
                      <rdg source="bib:Finot1904_01">yāṅ</rdg>
                  </app>
                  <app loc="C9">
-                     <lem>pom̃</lem>
+                     <lem>pom̆</lem>
                      <rdg source="bib:Finot1904_01">pov</rdg>
                  </app>
                  <app loc="C9">
-                     <lem>nim̃</lem>
+                     <lem>nim̆</lem>
                      <rdg source="bib:Finot1904_01">nei</rdg>
                  </app>
                  <app loc="C10">
-                     <lem>yam̃</lem>
+                     <lem>yam̆</lem>
                      <rdg source="bib:Finot1904_01">yāṅ</rdg>
                  </app>
                  <app loc="C10">
-                     <lem>Urām̃</lem>
+                     <lem>Urām̆</lem>
                      <rdg source="bib:Finot1904_01">Urāṅ</rdg>
                  </app>
                  <app loc="C11">
-                     <lem>yām̃</lem>
+                     <lem>yām̆</lem>
                      <rdg source="bib:Finot1904_01">yāṅ</rdg>
                  </app>
                  <app loc="C11">
-                     <lem>nim̃</lem>
+                     <lem>nim̆</lem>
                      <rdg source="bib:Finot1904_01">nei</rdg>
                  </app>
                  <app loc="C11">
-                     <lem>drim̃</lem>
+                     <lem>drim̆</lem>
                      <rdg source="bib:Finot1904_01">drei</rdg>
                  </app>
                  <app loc="C12">
-                     <lem>nim̃</lem>
+                     <lem>nim̆</lem>
                      <rdg source="bib:Finot1904_01">nei</rdg>
                  </app>
                  <app loc="C13">
-                     <lem>°ṇya nim̃</lem>
+                     <lem>°ṇya nim̆</lem>
                      <rdg source="bib:Finot1904_01">°ṇya nei</rdg>
                  </app>
                  <app loc="C13">
-                     <lem>loka nim̃</lem>
+                     <lem>loka nim̆</lem>
                      <rdg source="bib:Finot1904_01"> loka nei</rdg>
                  </app>
                  <app loc="C13">
-                     <lem>Urām̃</lem>
+                     <lem>Urām̆</lem>
                      <rdg source="bib:Finot1904_01">Urāṅ</rdg>
                  </app>
                  <app loc="C13">
-                     <lem>pasyāṁ puṇya nim̃</lem>
+                     <lem>pasyāṁ puṇya nim̆</lem>
                      <rdg source="bib:Finot1904_01">pasyāṁ puṇya nei</rdg>
                  </app>
                  <app loc="C14">
-                     <lem>yām̃ yam̃</lem>
+                     <lem>yām̆ yam̆</lem>
                      <rdg source="bib:Finot1904_01">yāṅ yaṅ</rdg>
                  </app>
                  <app loc="C14">
-                     <lem>karumvim̃</lem>
+                     <lem>karumvim̆</lem>
                      <rdg source="bib:Finot1904_01">karumvei</rdg>
                  </app>
                  <app loc="C14">
-                     <lem>kukuḥ yām̃</lem>
+                     <lem>kukuḥ yām̆</lem>
                      <rdg source="bib:Finot1904_01">kukuḥ yāṅ</rdg>
                  </app>
                  <app loc="D2">
@@ -291,35 +291,35 @@
                      <rdg source="bib:Finot1904_01">masan· nan·</rdg>
                  </app>
                  <app loc="D2">
-                     <lem>driy· yām̃</lem>
+                     <lem>driy· yām̆</lem>
                      <rdg source="bib:Finot1904_01">yāṅ</rdg>
                  </app>
                  <app loc="D2">
-                     <lem>sim̃</lem>
+                     <lem>sim̆</lem>
                      <rdg source="bib:Finot1904_01">sei</rdg>
                  </app>
                  <app loc="D2">
-                     <lem>Urām̃ yām̃</lem>
+                     <lem>Urām̆ yām̆</lem>
                      <rdg source="bib:Finot1904_01">Urāṅ yāṅ</rdg>
                  </app>
                  <app loc="D3">
-                     <lem>Urām̃</lem>
+                     <lem>Urām̆</lem>
                      <rdg source="bib:Finot1904_01">Urāṅ</rdg>
                  </app>
                  <app loc="D4">
-                     <lem>Urām̃</lem>
+                     <lem>Urām̆</lem>
                      <rdg source="bib:Finot1904_01">Urāṅ</rdg>
                  </app>
                  <app loc="D5">
-                     <lem>Urām̃</lem>
+                     <lem>Urām̆</lem>
                      <rdg source="bib:Finot1904_01">Urāṅ</rdg>
                  </app>
                  <app loc="D6">
-                     <lem>rim̃</lem>
+                     <lem>rim̆</lem>
                      <rdg source="bib:Finot1904_01">rei</rdg>
                  </app>
                  <app loc="D6">
-                     <lem>Urām̃</lem>
+                     <lem>Urām̆</lem>
                      <rdg source="bib:Finot1904_01">Urāṅ</rdg>
                  </app>
                </listApp>

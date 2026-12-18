@@ -127,7 +127,7 @@
 <app loc="1"><lem source="bib:Griffiths+al2012_01">ḍamareśvarāya</lem><rdg source="bib:Huber1911_01">ḍāmareśvarāya</rdg></app>
 <app loc="1"><lem>dv<unclear>ā</unclear><gap reason="lost" extent="unknown" unit="character"/></lem>
 <rdg source="bib:Griffiths+al2012_01">vāṅ-kṣetraṁ dv<supplied reason="lost">i</supplied></rdg>
-<rdg source="bib:Huber1911_01">pam̃rkṣetraṁ tradvaḥ<gap reason="undefined" extent="unknown" unit="character"/></rdg>
+<rdg source="bib:Huber1911_01">pam̆rkṣetraṁ tradvaḥ<gap reason="undefined" extent="unknown" unit="character"/></rdg>
 <note>There definitely is no repetition of the syllable <foreign>tra</foreign> at the end of the line, as Huber seems to have supposed.</note>
 </app>
 <app loc="2"><lem source="bib:Griffiths+al2012_01">kos·-ruluṅ·-kṣetraṁ</lem><rdg source="bib:Huber1911_01"><gap reason="undefined" extent="unknown" unit="character"/> kṣetram</rdg>

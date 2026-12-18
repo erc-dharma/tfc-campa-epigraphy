@@ -63,47 +63,47 @@
          <div type="edition" xml:lang="ocm-Latn" rendition="class:83233 maturity:83213">
             <div type="textpart" subtype="zone" n="1"><head xml:lang="eng">Main face</head>
                 <p><milestone type="pagelike" unit="face" n="A"/>
-<lb n="A1"/><g ref="sym:floret" type="symbol">*</g> <g ref="sym:bar-curly" type="punctuation">.</g> <g ref="sym:bar" type="punctuation">.</g> nī mūla humā makapun· glai<!-- sapi2argr: je ne vois pas bien la voyelle -ai ici.--> cam̃k· <unclear>sam̃</unclear><supplied reason="lost">k·</supplied> <gap reason="lost" extent="unknown"/>
+<lb n="A1"/><g ref="sym:floret" type="symbol">*</g> <g ref="sym:bar-curly" type="punctuation">.</g> <g ref="sym:bar" type="punctuation">.</g> nī mūla humā makapun· glai<!-- sapi2argr: je ne vois pas bien la voyelle -ai ici.--> cam̆k· <unclear>sam̆</unclear><supplied reason="lost">k·</supplied> <gap reason="lost" extent="unknown"/>
 <lb n="A2"/><gap reason="illegible" unit="character" quantity="1"/>liṅga bhagavatī kauṭhāreśvarī ṅan· humā devatā nī paka<!-- sapi2argr: nī pak· comme dans C. 208 ?--><gap reason="lost" extent="unknown"/>
-<lb n="A3"/><gap reason="lost" unit="character" quantity="1"/>· jem̃ paradravya si pu pom̃ tana rayā Indravarmma pu pom̃ ku s<unclear>ā sthā</unclear><supplied reason="lost">na</supplied> <gap reason="lost" extent="unknown"/>
-<lb n="A4"/><unclear>ṅa</unclear>n· sthāna prathama di Īśāna <unclear>v</unclear>ik· cam̃k·<!-- sapi2argr j'ai enlevé le "m̃" unclear. --> luvuk· <unclear>m</unclear>utiy·<!-- sapi2argr : au lieu de (b)utiy·--> nau dakṣi<unclear>ṇa</unclear> <gap reason="lost" extent="unknown"/>
-<lb n="A5"/>tam̃l· cam̃k· sam̃k· nau paścima raḥ cam̃k· tipā cam̃k· raḥ tanr̥n· vīre<unclear>śa</unclear> <gap reason="lost" extent="unknown"/>
+<lb n="A3"/><gap reason="lost" unit="character" quantity="1"/>· jem̆ paradravya si pu pom̆ tana rayā Indravarmma pu pom̆ ku s<unclear>ā sthā</unclear><supplied reason="lost">na</supplied> <gap reason="lost" extent="unknown"/>
+<lb n="A4"/><unclear>ṅa</unclear>n· sthāna prathama di Īśāna <unclear>v</unclear>ik· cam̆k·<!-- sapi2argr j'ai enlevé le "m̆" unclear. --> luvuk· <unclear>m</unclear>utiy·<!-- sapi2argr : au lieu de (b)utiy·--> nau dakṣi<unclear>ṇa</unclear> <gap reason="lost" extent="unknown"/>
+<lb n="A5"/>tam̆l· cam̆k· sam̆k· nau paścima raḥ cam̆k· tipā cam̆k· raḥ tanr̥n· vīre<unclear>śa</unclear> <gap reason="lost" extent="unknown"/>
 	<!-- C. 17, l. 8 and C. 101, A l. 13: tanr̥ñ· vīrapura; C. 101, A. 17: tanr̥ñ· mahīśa. -->
-<lb n="A6"/>n<unclear>au</unclear> Uttara s<unclear>ā</unclear> <unclear>Ā</unclear>ra saum̃ hum<unclear>ā</unclear> nagara tipā kraum̃ vvam̃ tam̃l cam̃k· ka<unclear>vai</unclear>ṅ· <gap reason="lost" extent="unknown"/>
-<lb n="A7"/>katruv· tam̃l· jalān· rayā nau tupak· jalān· rayā tam̃l· pa<supplied reason="lost">ścima</supplied> <gap reason="lost" extent="unknown"/>
+<lb n="A6"/>n<unclear>au</unclear> Uttara s<unclear>ā</unclear> <unclear>Ā</unclear>ra saum̆ hum<unclear>ā</unclear> nagara tipā kraum̆ vvam̆ tam̆l cam̆k· ka<unclear>vai</unclear>ṅ· <gap reason="lost" extent="unknown"/>
+<lb n="A7"/>katruv· tam̆l· jalān· rayā nau tupak· jalān· rayā tam̆l· pa<supplied reason="lost">ścima</supplied> <gap reason="lost" extent="unknown"/>
 	<!-- % or ka truv·? -->
-<lb break="no" n="A8"/>vyottara raḥ cam̃k· tam̃l· kraum̃ curaṁ nau pūrvva dalvan· kraum̃ dalvan· tuṁ tam̃<unclear>l</unclear><supplied reason="lost">·</supplied> <gap reason="lost" extent="unknown"/>
-<lb n="A8"/>humā di vumvauṅ· sā sthāna Anan· humā vauk· pūrvva Anr̥m̃ dakṣiṇa pa<unclear>śc</unclear><supplied reason="lost">ima</supplied> <gap reason="lost" extent="unknown"/>
+<lb break="no" n="A8"/>vyottara raḥ cam̆k· tam̆l· kraum̆ curaṁ nau pūrvva dalvan· kraum̆ dalvan· tuṁ tam̆<unclear>l</unclear><supplied reason="lost">·</supplied> <gap reason="lost" extent="unknown"/>
+<lb n="A8"/>humā di vumvauṅ· sā sthāna Anan· humā vauk· pūrvva Anr̥m̆ dakṣiṇa pa<unclear>śc</unclear><supplied reason="lost">ima</supplied> <gap reason="lost" extent="unknown"/>
 	<!-- % at the end, perhaps sā sthāna? -->
-<lb n="A10" break="no"/>ṇa humā kluṅ· kanvā danrāk· Atam̃ṁ yauṁ <num value="127">127</num><!--sapi2argr: au lieu de 125--> jāk· ṅan· tauk· <unclear>nau</unclear> <gap reason="lost" extent="unknown"/>
-<lb n="A11"/>yām̃ vr̥ddheśvara pūrvva dakṣiṇa hum<unclear>ā</unclear><!-- sapi2argr ajout du unclear--> nagara paścima humā yām̃ vr̥ddhe<gap reason="lost" extent="unknown"/>
-<lb n="A12" break="no"/>ṅ· kanvā danrāk· Atam̃ṁ yauṁ <num value="88">88</num> jāk· sā sthāna trā Anan· humā dver·<!-- sapi2argr : au lieu de ṅver·. Cf. comparaison avec la ligne d'en dessous "kluṅ" et "danrāk"--> <gap reason="lost" extent="unknown"/>
-<lb n="A13" break="no"/>mā nagara Uttara dandau tryam̃ <unclear cert="low">baṇa</unclear> humā kluṅ· kanvā danrāk· Atam̃ṁ y<unclear>au</unclear><supplied reason="lost">ṁ</supplied> <gap reason="lost" extent="unknown"/>
+<lb n="A10" break="no"/>ṇa humā kluṅ· kanvā danrāk· Atam̆ṁ yauṁ <num value="127">127</num><!--sapi2argr: au lieu de 125--> jāk· ṅan· tauk· <unclear>nau</unclear> <gap reason="lost" extent="unknown"/>
+<lb n="A11"/>yām̆ vr̥ddheśvara pūrvva dakṣiṇa hum<unclear>ā</unclear><!-- sapi2argr ajout du unclear--> nagara paścima humā yām̆ vr̥ddhe<gap reason="lost" extent="unknown"/>
+<lb n="A12" break="no"/>ṅ· kanvā danrāk· Atam̆ṁ yauṁ <num value="88">88</num> jāk· sā sthāna trā Anan· humā dver·<!-- sapi2argr : au lieu de ṅver·. Cf. comparaison avec la ligne d'en dessous "kluṅ" et "danrāk"--> <gap reason="lost" extent="unknown"/>
+<lb n="A13" break="no"/>mā nagara Uttara dandau tryam̆ <unclear cert="low">baṇa</unclear> humā kluṅ· kanvā danrāk· Atam̆ṁ y<unclear>au</unclear><supplied reason="lost">ṁ</supplied> <gap reason="lost" extent="unknown"/>
 	<!-- <unclear cert="low">baṇa</unclear>: the same word also occurs in A16 and its final syllable in A10 and A15. Both here and in A16, the first syllable cannot be read with certainty. -->
-<lb n="A14"/>sthāna Anan· sumalirām̃ pūrvva kraum̃ dakṣiṇa humā nagara paścima ti<supplied reason="lost">pā</supplied><gap reason="lost" extent="unknown"/>
-<lb n="A15" break="no"/>ṇa humā kluṅ· kanvā danrāk· Atam̃ṁ yau<unclear>ṁ</unclear> <num value="555">555</num> jāk· sā sthāna trā <gap reason="lost" extent="unknown"/>
-<lb n="A16"/>nagara paścima tipā ravaum̃ Uttara <unclear>humā</unclear> naga<unclear>ra</unclear> <unclear>ba?</unclear>ṇa humā kluṅ· ka<unclear>n</unclear>v<supplied reason="lost">ā</supplied> <gap reason="lost" extent="unknown"/>
+<lb n="A14"/>sthāna Anan· sumalirām̆ pūrvva kraum̆ dakṣiṇa humā nagara paścima ti<supplied reason="lost">pā</supplied><gap reason="lost" extent="unknown"/>
+<lb n="A15" break="no"/>ṇa humā kluṅ· kanvā danrāk· Atam̆ṁ yau<unclear>ṁ</unclear> <num value="555">555</num> jāk· sā sthāna trā <gap reason="lost" extent="unknown"/>
+<lb n="A16"/>nagara paścima tipā ravaum̆ Uttara <unclear>humā</unclear> naga<unclear>ra</unclear> <unclear>ba?</unclear>ṇa humā kluṅ· ka<unclear>n</unclear>v<supplied reason="lost">ā</supplied> <gap reason="lost" extent="unknown"/>
 <lb n="A17"/>Anan· <unclear>mula Āra</unclear> pūrvva dakṣi<unclear>ṇa</unclear> humā nagara paścima Uttara humā <unclear>na</unclear><supplied reason="lost">gara</supplied><!-- sapi2argr (na)[gara]: ajout.--> <gap reason="lost" extent="unknown"/>
-<lb n="A18"/> <num value="112">112</num> jāk· <unclear>sā sthā</unclear>na trā Anan· humā <unclear>mam̃</unclear> pūrvva dakṣiṇa humā nagara <gap reason="lost" extent="unknown"/>
-<lb n="A19" break="no"/>mā kluṅ· kanvā danrāk· Atam̃ṁ yauṁ <num value="6">6</num> jāk·<!-- sapi2argr: au lieu de (ma)k·--> sā sthāna trā Anan· humā <gap reason="lost" extent="unknown"/>
-<lb n="A20"/>nan· humā cam̃ḥ klum̃ talim̃ 37 jāk· <g ref="sym:bar" type="punctuation">.</g> humā cam̃ḥ savik· trā <num value="17">17</num> jāk·</p>
+<lb n="A18"/> <num value="112">112</num> jāk· <unclear>sā sthā</unclear>na trā Anan· humā <unclear>mam̆</unclear> pūrvva dakṣiṇa humā nagara <gap reason="lost" extent="unknown"/>
+<lb n="A19" break="no"/>mā kluṅ· kanvā danrāk· Atam̆ṁ yauṁ <num value="6">6</num> jāk·<!-- sapi2argr: au lieu de (ma)k·--> sā sthāna trā Anan· humā <gap reason="lost" extent="unknown"/>
+<lb n="A20"/>nan· humā cam̆ḥ klum̆ talim̆ 37 jāk· <g ref="sym:bar" type="punctuation">.</g> humā cam̆ḥ savik· trā <num value="17">17</num> jāk·</p>
 <p>
-<lb n="A21"/><supplied reason="lost">quatrefoil</supplied> <g ref="sym:bar" type="punctuation">.</g> <g ref="sym:bar-curly" type="punctuation">.</g> <g ref="sym:bar-curly" type="punctuation">.</g> <g ref="sym:bar" type="punctuation">.</g> śalāv·<!--sapi2argr au lieu de śamāv·--> maAkyam̃ pandau<unclear>v</unclear>· Air· māḥ sā <num value="35">35</num><!--sapi2argr: ou 34.--> thil· <unclear>p</unclear>i<supplied reason="lost">rak·</supplied> <gap reason="lost" extent="unknown"/>
-<lb n="A22"/><num value="19">19</num> thil· pirak· pralaum̃ pandauv· Air· māḥ sā <num value="10">10</num> thi<supplied reason="lost">l·</supplied> <gap reason="lost" extent="unknown"/>
-<lb n="A23"/>thil· limān· lakim̃ sā Anan· <unclear>dhunum̃</unclear> ratā yām̃ pom̃ <gap reason="lost" extent="unknown"/>
-<lb n="A24"/>svāpadevaparamātmaja yām̃ pom̃ ku Indravarmma pu <gap reason="lost" extent="unknown"/>
-<lb n="A25"/>nerohiṇī<!-- sapi2argr : ī à la fin--> Ur<unclear>ām̃</unclear> paramapura humā virān· manraum̃ va <gap reason="lost" extent="unknown"/>
+<lb n="A21"/><supplied reason="lost">quatrefoil</supplied> <g ref="sym:bar" type="punctuation">.</g> <g ref="sym:bar-curly" type="punctuation">.</g> <g ref="sym:bar-curly" type="punctuation">.</g> <g ref="sym:bar" type="punctuation">.</g> śalāv·<!--sapi2argr au lieu de śamāv·--> maAkyam̆ pandau<unclear>v</unclear>· Air· māḥ sā <num value="35">35</num><!--sapi2argr: ou 34.--> thil· <unclear>p</unclear>i<supplied reason="lost">rak·</supplied> <gap reason="lost" extent="unknown"/>
+<lb n="A22"/><num value="19">19</num> thil· pirak· pralaum̆ pandauv· Air· māḥ sā <num value="10">10</num> thi<supplied reason="lost">l·</supplied> <gap reason="lost" extent="unknown"/>
+<lb n="A23"/>thil· limān· lakim̆ sā Anan· <unclear>dhunum̆</unclear> ratā yām̆ pom̆ <gap reason="lost" extent="unknown"/>
+<lb n="A24"/>svāpadevaparamātmaja yām̆ pom̆ ku Indravarmma pu <gap reason="lost" extent="unknown"/>
+<lb n="A25"/>nerohiṇī<!-- sapi2argr : ī à la fin--> Ur<unclear>ām̆</unclear> paramapura humā virān· manraum̆ va <gap reason="lost" extent="unknown"/>
 </p>
 </div>
     <div type="textpart" subtype="zone" n="2"><head xml:lang="eng">Lateral face</head>
         <p><milestone type="pagelike" unit="face" n="B"/>
 <lb n="B1"/> ... yapasakraśamaddahaka to
 <lb n="B2"/> X likuk· rai raśūmya X haramaku sevyak· ravebhak· gasav· prauṅ· deva
-<lb n="B3"/> X thām̃ p<unclear>ū</unclear>rvvakāla mula<unclear>m̃</unclear> <gap reason="illegible" unit="character" quantity="7"/> prakr̥ta d<unclear>v</unclear>ārarājasu pratiṣṭa yām̃ <unclear>Ī</unclear><lb break="no" n="B4"/><unclear>ś</unclear>ānaliṅgeśvara prakr̥ta <unclear>drāhaṣunana</unclear> sthāpanā yām̃ śivaliṅga di sthāna bhagava<lb break="no" n="B5"/><supplied reason="lost">tī kauṭh</supplied><unclear>ā</unclear>reśvarī vuḥ sarvvadravya bhogopabhoga kṣetrā<unclear>dama</unclear> prakr̥ta hema<unclear>bh</unclear>ra
-<lb n="B6"/> ... n· ... punanapu pratiṣṭa yām̃ pom̃ ku śriśānabhadreśvara pu <supplied reason="lost">pom̃</supplied>
+<lb n="B3"/> X thām̆ p<unclear>ū</unclear>rvvakāla mula<unclear>m̆</unclear> <gap reason="illegible" unit="character" quantity="7"/> prakr̥ta d<unclear>v</unclear>ārarājasu pratiṣṭa yām̆ <unclear>Ī</unclear><lb break="no" n="B4"/><unclear>ś</unclear>ānaliṅgeśvara prakr̥ta <unclear>drāhaṣunana</unclear> sthāpanā yām̆ śivaliṅga di sthāna bhagava<lb break="no" n="B5"/><supplied reason="lost">tī kauṭh</supplied><unclear>ā</unclear>reśvarī vuḥ sarvvadravya bhogopabhoga kṣetrā<unclear>dama</unclear> prakr̥ta hema<unclear>bh</unclear>ra
+<lb n="B6"/> ... n· ... punanapu pratiṣṭa yām̆ pom̆ ku śriśānabhadreśvara pu <supplied reason="lost">pom̆</supplied>
 <lb n="B7"/> <supplied reason="lost">ku</supplied> di śaka sidaḥ Amvara-vivara-sarorūhāri-sarorūhāntaka kvak· ṅan· purāṇāna
-<lb n="B8"/> ? ? pur· <unclear>sira</unclear> pam̃r· myauḥ di śilādvāra yām̃ śivaliṅga di śilādvāra yām̃ pom̃ ku śriśā<lb break="no" n="B9"/><supplied reason="lost">na</supplied>bhadreśvara pu pom̃ ku cirakāla rai sidaḥ yām̃ pom̃ <unclear>nāja</unclear>ya<unclear>ha</unclear>rai Utpatti pu ⌈<lb break="no" n="B10"/><supplied reason="lost">pom̃ ta</supplied>na rayā U<unclear>ro</unclear>ja pu pom̃ tana rayā bhadravarmma pu pom̃ tana rayā śrī jaya sim̃havarmma
-<lb n="B11"/> <supplied reason="lost">parame</supplied><unclear>śvara</unclear> nan· pu pom̃ tana rayā Indravarmma pu pom̃ ku nan· pak· punarjjanma trā <unclear>thām̃</unclear> bhr̥guśā
+<lb n="B8"/> ? ? pur· <unclear>sira</unclear> pam̆r· myauḥ di śilādvāra yām̆ śivaliṅga di śilādvāra yām̆ pom̆ ku śriśā<lb break="no" n="B9"/><supplied reason="lost">na</supplied>bhadreśvara pu pom̆ ku cirakāla rai sidaḥ yām̆ pom̆ <unclear>nāja</unclear>ya<unclear>ha</unclear>rai Utpatti pu ⌈<lb break="no" n="B10"/><supplied reason="lost">pom̆ ta</supplied>na rayā U<unclear>ro</unclear>ja pu pom̆ tana rayā bhadravarmma pu pom̆ tana rayā śrī jaya sim̆havarmma
+<lb n="B11"/> <supplied reason="lost">parame</supplied><unclear>śvara</unclear> nan· pu pom̆ tana rayā Indravarmma pu pom̆ ku nan· pak· punarjjanma trā <unclear>thām̆</unclear> bhr̥guśā
 <lb n="B12" break="no"/><supplied reason="lost">sana</supplied> ? ya
             </p>
          </div>
@@ -128,7 +128,7 @@
 <!-- 
 Estampages EFEO: 22, n. 234 et 235, les deux derniers reproduits sur CD.
 La stèle ayant été rognée, son texte n'a pas pu être publié. Mots cités par Aymonier et Schweyer:
-A. liṅga bhagavatī kauṭhāreśvarī / śrī indravarmma / com̃k som̃k / tanr̥n / humā nagara / tipa kroṅ kaveṅ tatrav / tam̃l jalan rayā / nau tupak jalan rayā / 125 jāk / 55 jāk / 555 jāk / 442, 60, 35, 15 jāk / limān lakei sā / humā virān manroṅ
+A. liṅga bhagavatī kauṭhāreśvarī / śrī indravarmma / com̆k som̆k / tanr̥n / humā nagara / tipa kroṅ kaveṅ tatrav / tam̆l jalan rayā / nau tupak jalan rayā / 125 jāk / 55 jāk / 555 jāk / 442, 60, 35, 15 jāk / limān lakei sā / humā virān manroṅ
 B. śivaliṅga / bhagava / śrīśānabhadreśvara / yāṅ śivalinga di śilādvāra / śrī jaya siṅhavarmma / indravarmma
 -->
            <p><!-- formulate epigraphic lemma here, using the items of primary bibliography --></p>

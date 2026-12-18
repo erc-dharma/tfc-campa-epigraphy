@@ -96,18 +96,18 @@
 		</graphic>
 	</facsimile>
 	<text xml:space="preserve"><body><div type="edition" xml:lang="ocm-Latn" rendition="class:83233 maturity:00000">
-<p><lb n="1"/><g ref="sym:bar" type="punctuation">.</g><g ref="sym:floret" type="symbol">*</g><g ref="sym:bar" type="punctuation">.</g> svasti<g ref="sym:bar" type="punctuation">.</g> pu pom̃ ku nan· sūnnu
-<lb n="2"/>yām̃ pom̃ ku śrī jaya siṅhavarmmadeva
-<lb n="3"/>Urām̃ ṅauk· glauṅ· vijaya paripāla rāṣ<orig>t</orig>ra sim̃ tmum̃
+<p><lb n="1"/><g ref="sym:bar" type="punctuation">.</g><g ref="sym:floret" type="symbol">*</g><g ref="sym:bar" type="punctuation">.</g> svasti<g ref="sym:bar" type="punctuation">.</g> pu pom̆ ku nan· sūnnu
+<lb n="2"/>yām̆ pom̆ ku śrī jaya siṅhavarmmadeva
+<lb n="3"/>Urām̆ ṅauk· glauṅ· vijaya paripāla rāṣ<orig>t</orig>ra sim̆ tmum̆
 <lb n="4"/>jaya di nagara yvan· maUdyāṇna gulāc· tok· nagara
-<lb n="5"/>braḥ kānda nī yuddha Aneka sim̃ tmum̃ gulāc· jem̃ nagara ca<lb break="no" n="6"/>mpa di śaka loka-Aṣṭārdh<orig>a</orig>nalaḥ-ṇrapaḥ pakram̃t<unclear>t</unclear>a tri<lb break="no" n="7"/>bh<choice><sic>a</sic><corr>u</corr></choice>vanākrānta nī ṅan· ri jittasatrāsi sim̃ tmum̃ jaya di kvīra
-<lb n="8"/>tmum̃ vuḥ bhogopabhoga yathādeva liṅga vukam̃n· rim̃ sim̃ jmai tmum̃
-<lb n="9"/>jem̃ nagara kvīra jem̃ nagara campa sadākāla<g ref="sym:bar" type="punctuation">.</g>
+<lb n="5"/>braḥ kānda nī yuddha Aneka sim̆ tmum̆ gulāc· jem̆ nagara ca<lb break="no" n="6"/>mpa di śaka loka-Aṣṭārdh<orig>a</orig>nalaḥ-ṇrapaḥ pakram̆t<unclear>t</unclear>a tri<lb break="no" n="7"/>bh<choice><sic>a</sic><corr>u</corr></choice>vanākrānta nī ṅan· ri jittasatrāsi sim̆ tmum̆ jaya di kvīra
+<lb n="8"/>tmum̆ vuḥ bhogopabhoga yathādeva liṅga vukam̆n· rim̆ sim̆ jmai tmum̆
+<lb n="9"/>jem̆ nagara kvīra jem̆ nagara campa sadākāla<g ref="sym:bar" type="punctuation">.</g>
  </p>
          </div><div type="apparatus">
 <listApp><!--Variants merely due to difference of transliteration conventions are not recorded.-->
                <app loc="3">
-	<lem source="bib:Griffiths2019_01">Urām̃</lem><rdg source="bib:Cabaton1904_01">uraṅ</rdg>
+	<lem source="bib:Griffiths2019_01">Urām̆</lem><rdg source="bib:Cabaton1904_01">uraṅ</rdg>
 	</app>
 	<app loc="3">
 	<lem source="bib:Griffiths2019_01">rāṣ<orig>t</orig>ra</lem>
@@ -126,10 +126,10 @@
 	<note><!--We concur with Finot's reading, proposed in the same footnote. -->The same spelling is found in <ref target="DHARMA_INSCIC00043.xml">C. 43</ref>, face B, lines 4 and 7.</note>
 	</app>
 	<app loc="6">
-	<lem>pakram̃t<unclear>t</unclear>a</lem>
-	<rdg source="bib:Cabaton1904_01 bib:Griffiths2019_01">pakram̃ttha</rdg>
+	<lem>pakram̆t<unclear>t</unclear>a</lem>
+	<rdg source="bib:Cabaton1904_01 bib:Griffiths2019_01">pakram̆ttha</rdg>
 <!--	<note>Cf. <ref target="DHARMA_INSCIC00043.xml">C. 43</ref>, face A, line 9 and c, lines 15 and 21; <ref target="DHARMA_INSCIC00118.xml">C. 118</ref>.</note>-->
-<note>This word must be equivalent to <foreign>pakram̃tta</foreign> in <ref target="DHARMA_INSCIC00042.xml">C. 42</ref>, line 10, where the subscript <foreign>t</foreign> is clear.</note></app>
+<note>This word must be equivalent to <foreign>pakram̆tta</foreign> in <ref target="DHARMA_INSCIC00042.xml">C. 42</ref>, line 10, where the subscript <foreign>t</foreign> is clear.</note></app>
 	<app loc="6">
 	<lem>tri<lb break="no" n="7"/>bh<choice><sic>a</sic><corr>u</corr></choice>vanākrānta</lem>
 	<note>Cf. <bibl><ptr target="bib:Vickery2004_01"/><citedRange unit="page">11, 51, 52</citedRange></bibl> for the name of the 16th-century Cambodian ruler Tribhuvanādityavarman, whose name is likewise spelt without the expected <foreign>u</foreign>.</note>
@@ -144,7 +144,7 @@
 	<rdg source="bib:Cabaton1904_01">kvīr</rdg>
 	</app>
 	<app loc="8">
-		<lem source="bib:Griffiths2019_01">vukam̃n·</lem>
+		<lem source="bib:Griffiths2019_01">vukam̆n·</lem>
 		<rdg source="bib:Cabaton1904_01">vukān·</rdg>
 	</app>
 	<app loc="9">

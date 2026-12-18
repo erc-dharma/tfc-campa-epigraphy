@@ -89,10 +89,10 @@
 	</facsimile>
 	<text xml:space="preserve"><body><div type="edition" xml:lang="ocm-Latn" rendition="class:83233 maturity:83213">
 <p>
-<lb n="1"/><g ref="sym:floret" type="symbol">*</g> puṇaḥ yām̃ pom̃ ku śrī jayaparameśvaravarmmadeva pu pom̃ ku 
-<lb n="2"/>vuḥ di yām̃ pu nagara ṅan· vraḥ rūpa di śakarāja nī <num value="1155">1155</num> nī humā di kumvyām̃l·
-<lb n="3"/>sā sthāṇa anan· humā samr̥ddhījaya <num value="400">400</num> jāk· kvir· si vuḥ di hajai nan· <unclear>la</unclear><lb break="no" n="4"/>kim̃ krumvim̃ <num value="10">10</num> drim̃ humā vanūk· nī dharmmathateḥ <num value="1800">1800</num> jāk· humā vanūk· ni pu
-<lb n="5"/>Auk· <num value="1500">1500</num> jāk· kvir· campa lov· syaṁ vukāṁ lakim̃ krumvim̃ <num value="45">45</num> drim̃</p>  
+<lb n="1"/><g ref="sym:floret" type="symbol">*</g> puṇaḥ yām̆ pom̆ ku śrī jayaparameśvaravarmmadeva pu pom̆ ku 
+<lb n="2"/>vuḥ di yām̆ pu nagara ṅan· vraḥ rūpa di śakarāja nī <num value="1155">1155</num> nī humā di kumvyām̆l·
+<lb n="3"/>sā sthāṇa anan· humā samr̥ddhījaya <num value="400">400</num> jāk· kvir· si vuḥ di hajai nan· <unclear>la</unclear><lb break="no" n="4"/>kim̆ krumvim̆ <num value="10">10</num> drim̆ humā vanūk· nī dharmmathateḥ <num value="1800">1800</num> jāk· humā vanūk· ni pu
+<lb n="5"/>Auk· <num value="1500">1500</num> jāk· kvir· campa lov· syaṁ vukāṁ lakim̆ krumvim̆ <num value="45">45</num> drim̆</p>  
          </div>
 <div type="apparatus">
 <listApp>
@@ -113,7 +113,7 @@
 <rdg source="bib:Schweyer2005_01">| nī</rdg>
 </app>
 <app loc="2">
-<lem>kumvyām̃l</lem>
+<lem>kumvyām̆l</lem>
 <rdg source="bib:Schweyer2005_01">kumvyāl</rdg>
 </app><app loc="3">
 <lem>sthāṇa</lem>
@@ -139,23 +139,23 @@
                </app>
                -->
 <app loc="5">
-<lem>drim̃</lem>
+<lem>drim̆</lem>
 <rdg source="bib:Schweyer2005_01">driy ||</rdg>
 </app>
 </listApp>
 </div>
 <div type="translation" resp="part:argr">
 <p>Furthermore, Y.P.K. Śrī Jayaparameśvaravarmadeva, the P.P.K., offered to Yāṅ Pu Nagara and the Holy Form in this year of the Śaka king 1155:
-             rice-field at Kumvyām̃l, one unit. In this place, the rice-field of great abundance; 400 <foreign>jāk</foreign>. Khmers who are given to this domain: 10 men and women;
+             rice-field at Kumvyām̆l, one unit. In this place, the rice-field of great abundance; 400 <foreign>jāk</foreign>. Khmers who are given to this domain: 10 men and women;
             this rice-field <foreign>vanūk</foreign> at Dharmmathateḥ: 1800 <foreign>jāk</foreign>; this rice-field <foreign>vanūk</foreign> at Pu Auk: 1500 <foreign>jāk</foreign>; Khmers, Cams, Chinese (?), Siamese, Paganese: 45 men and women.</p>
 </div>
 <div type="translation" xml:lang="fra" source="bib:Lepoutre2013_01">
 <p>En outre, Y.P.K. Śrī Jayaparameśvaravarmadeva, le P.P.K., offrit à Yāṅ Pu Nagara et à la Sainte apparence en cette année du roi des Śaka 1155 :
-               la rizière de Kumvyām̃l, un emplacement. En ce lieu, la rizière de grande abondance : 400 <foreign>jāk</foreign>. Des Khmers qui sont donnés à ce domaine : 10 hommes et femmes ;
+               la rizière de Kumvyām̆l, un emplacement. En ce lieu, la rizière de grande abondance : 400 <foreign>jāk</foreign>. Des Khmers qui sont donnés à ce domaine : 10 hommes et femmes ;
                cette rizière <foreign>vanūk</foreign> de Dharmmathateḥ : 1800 <foreign>jāk</foreign> ; cette rizière <foreign>vanūk</foreign> de Pu Auk : 1500 <foreign>jāk</foreign> ; ses Khmers, des 
                Cams, des Chinois (?), des Siamois, des Paganais : 45 hommes et femmes.</p>
 </div><div type="commentary">
-<p>The difficult sequence <foreign>humā di kumvyām̃l· sā sthāṇa anan· humā samr̥ddhījaya</foreign> may be compared with <ref target="DHARMA_INSCIC00005.xml">C. 5</ref>, ll. 9-10 and 14-15.</p>
+<p>The difficult sequence <foreign>humā di kumvyām̆l· sā sthāṇa anan· humā samr̥ddhījaya</foreign> may be compared with <ref target="DHARMA_INSCIC00005.xml">C. 5</ref>, ll. 9-10 and 14-15.</p>
 <p>Concerning the translation of the term <foreign>lauv</foreign> as <q>Chinese</q>, see our commentary on <ref target="DHARMA_INSCIC00007.xml">C. 7</ref>. Schweyer translated it as <q>Lao</q>.</p>
 </div>
 <div type="bibliography">

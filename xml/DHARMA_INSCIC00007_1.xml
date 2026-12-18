@@ -100,9 +100,9 @@
 		<div type="edition" xml:lang="ocm-Latn" rendition="class:83233 maturity:83213">
             <p>
             <lb n="1"/><gap reason="lost" extent="unknown" unit="character"/><unclear>n</unclear>damayā <gap reason="lost" extent="unknown" unit="character"/> <supplied reason="lost">jāk· ṅan·</supplied>
-            <lb n="2"/><supplied reason="lost">ta</supplied>nd<unclear>o</unclear>m̃ laṅguv· māḥ <unclear>bhoga</unclear> <num value="30">30</num> thil· p<unclear>i</unclear>rak<supplied reason="lost">·</supplied>
-            <lb n="3"/><supplied reason="lost">bh</supplied><unclear>o</unclear>ga <unclear>300</unclear> thil· kvi<supplied reason="lost">r</supplied>· ja<supplied reason="lost">v</supplied>ā laum̃ vukāṁ sya<unclear>ṁ</unclear>
-            <lb n="4"/><num><gap reason="lost" quantity="1" unit="character"/>3</num> drim̃ śvam̃l· m<unclear>auk·</unclear> madrim̃ <num value="4">4</num> drim̃ mauk· vuṅā
+            <lb n="2"/><supplied reason="lost">ta</supplied>nd<unclear>o</unclear>m̆ laṅguv· māḥ <unclear>bhoga</unclear> <num value="30">30</num> thil· p<unclear>i</unclear>rak<supplied reason="lost">·</supplied>
+            <lb n="3"/><supplied reason="lost">bh</supplied><unclear>o</unclear>ga <unclear>300</unclear> thil· kvi<supplied reason="lost">r</supplied>· ja<supplied reason="lost">v</supplied>ā laum̆ vukāṁ sya<unclear>ṁ</unclear>
+            <lb n="4"/><num><gap reason="lost" quantity="1" unit="character"/>3</num> drim̆ śvam̆l· m<unclear>auk·</unclear> madrim̆ <num value="4">4</num> drim̆ mauk· vuṅā
             </p>
          </div>
 <div type="apparatus">
@@ -114,21 +114,21 @@
 <app loc="1">
 <lem><supplied reason="lost">jāk· ṅan·</supplied></lem><note>this restitution is based on the analysis of the term <foreign>tandoṅ laṅguv</foreign> (see note in <bibl><ptr target="bib:Lepoutre2013_01"/><citedRange unit="page">232-235</citedRange></bibl>).</note></app>
 <app loc="4">
-<lem><num><gap reason="lost" quantity="1" unit="character"/></num>3 drim̃</lem>
+<lem><num><gap reason="lost" quantity="1" unit="character"/></num>3 drim̆</lem>
 <note>the fact that five ethnic groups are nammed in the previous line suggests that another digit needs to be restored in front of the figure <foreign>3</foreign>.</note>
 </app>
 </listApp>
 </div>
 <div type="translation">
-<p>... <foreign>jāk</foreign> with <foreign>tamdom̃ laṅguv</foreign>.</p><p>Gold as property: 30 <foreign>thil</foreign>; silver as property: 300 <foreign>thil</foreign>;</p><p>Khmers, Javanese, Chinese <supplied reason="explanation">?</supplied>, Paganese, Siamese: #3 persons. Family of <foreign>mauk</foreign> Madrim̃: 4 persons; of <foreign>mauk</foreign> Vuṅā...</p>
+<p>... <foreign>jāk</foreign> with <foreign>tamdom̆ laṅguv</foreign>.</p><p>Gold as property: 30 <foreign>thil</foreign>; silver as property: 300 <foreign>thil</foreign>;</p><p>Khmers, Javanese, Chinese <supplied reason="explanation">?</supplied>, Paganese, Siamese: #3 persons. Family of <foreign>mauk</foreign> Madrim̆: 4 persons; of <foreign>mauk</foreign> Vuṅā...</p>
 </div>
 <div type="translation" xml:lang="fra">
-<p>... <foreign>jāk</foreign> avec <foreign>tamdom̃ laṅguv</foreign></p><p>De l'or pour les biens : 30 <foreign>thil</foreign> ; de l'argent pour les biens : 300 <foreign>thil</foreign> ; </p><p>Des Khmers, des Javanais, des Chinois <supplied reason="explanation">?</supplied>, des Paganais, des Siamois : #3 personnes. Famille de <foreign>mauk</foreign> Madrim̃ : 4 personnes ; de <foreign>mauk</foreign> Vuṅā...</p>
+<p>... <foreign>jāk</foreign> avec <foreign>tamdom̆ laṅguv</foreign></p><p>De l'or pour les biens : 30 <foreign>thil</foreign> ; de l'argent pour les biens : 300 <foreign>thil</foreign> ; </p><p>Des Khmers, des Javanais, des Chinois <supplied reason="explanation">?</supplied>, des Paganais, des Siamois : #3 personnes. Famille de <foreign>mauk</foreign> Madrim̆ : 4 personnes ; de <foreign>mauk</foreign> Vuṅā...</p>
 </div>
 
-<div type="commentary"><!-- <p>Concerning <foreign>tandom̃ laṅguv</foreign> (also occurred in <ref target="DHARMA_INSCIC00005.xml">C. 5</ref>), see the discussion in <bibl><ptr target="cic-bibl:ECIC-IV"/>: <check><biblScope>forthcoming</biblScope></check></bibl>.</p>
+<div type="commentary"><!-- <p>Concerning <foreign>tandom̆ laṅguv</foreign> (also occurred in <ref target="DHARMA_INSCIC00005.xml">C. 5</ref>), see the discussion in <bibl><ptr target="cic-bibl:ECIC-IV"/>: <check><biblScope>forthcoming</biblScope></check></bibl>.</p>
                <p>We do not really know if <foreign>javā</foreign> refered to the indonesian Java, see <bibl><ptr target="cic-bibl:ferlus-2010"/></bibl>.</p>  -->
-<p>The term <foreign>laum̃</foreign> (= <foreign>lauv</foreign> or <foreign>lov</foreign>, also occuring in <ref target="DHARMA_INSCIC00030B1.xml">C. 30 B1</ref>) is recorded in the available dictionaries and translated there as 'Chinese'. However, it it possible that, originally, this word (identical to the Thai word used to name the modern state of Laos) suggests Thai-speaking populations. The possibility that the term <foreign>lauv</foreign> used in these inscriptions could designate a Lao population should be kept in mind.</p>
+<p>The term <foreign>laum̆</foreign> (= <foreign>lauv</foreign> or <foreign>lov</foreign>, also occuring in <ref target="DHARMA_INSCIC00030B1.xml">C. 30 B1</ref>) is recorded in the available dictionaries and translated there as 'Chinese'. However, it it possible that, originally, this word (identical to the Thai word used to name the modern state of Laos) suggests Thai-speaking populations. The possibility that the term <foreign>lauv</foreign> used in these inscriptions could designate a Lao population should be kept in mind.</p>
 </div>
 <div type="bibliography">
 <p>A few words were read by Bergaigne (<bibl rend="omitname"><ptr target="bib:Bergaigne1888_01"/></bibl>); some more by Aymonier (<bibl rend="omitname"><ptr target="bib:Aymonier1891_01"/></bibl>); partially summarised in English, by Majumdar (<bibl><ptr target="bib:Majumdar1985_01"/><citedRange unit="page">209</citedRange></bibl>), whence <bibl><ptr target="bib:Golzio2004_01"/><citedRange unit="page">183</citedRange></bibl>. It was studied in <bibl><ptr target="bib:Jacques1977-1978_01"/><citedRange unit="page">1079-1080</citedRange></bibl> but was integrally published for the first time by Lepoutre (<bibl rend="omitname"><ptr target="bib:Lepoutre2013_01"/></bibl>), which publication is taken as point of departure here.</p>

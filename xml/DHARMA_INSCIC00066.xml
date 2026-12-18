@@ -44,7 +44,7 @@
                <physDesc>
                   <handDesc>
                     <p>The lettering is characteristic of the ninth century CE.</p>
-                     <p>From the beggining of face c, the scribe stops using the -<foreign>m̐</foreign>, and replace it with the -<foreign>ṁ</foreign>. The unusual use of -<foreign>m̃</foreign> is visible l. d8 in the word <foreign>Avam̃</foreign></p>
+                     <p>From the beggining of face c, the scribe stops using the -<foreign>m̐</foreign>, and replace it with the -<foreign>ṁ</foreign>. The unusual use of -<foreign>m̆</foreign> is visible l. d8 in the word <foreign>Avam̆</foreign></p>
                   </handDesc>
                </physDesc>
             </msDesc>
@@ -396,8 +396,8 @@ Voir le projet de note sous <p n="C28"...
               </lg>
               <lg n="51" met="anuṣṭubh">
                 <l n="a"><placeName type="cultivation" subtype="field" key="Lvuk Tandreṁ Lvuk Kavov">lvuk·-tandreṁ<!-- argr2sapi: tandrīṁ? -->-lvuk-kavov·</placeName>-kṣetraṁ</l><!-- argr2sapi: maybe possible and better to read karvov·? at least the fact that we expect an r and that this might be a way to get it should be mentioned in an apparatus note -->
-                <l n="b"><lb n="d8"/>vamanauṅ· ca Avam̃ tathā<space/></l>
-                <!-- argr2sapi: add to handNote that m̃ is used in this part of the text.  -->
+                <l n="b"><lb n="d8"/>vamanauṅ· ca Avam̆ tathā<space/></l>
+                <!-- argr2sapi: add to handNote that m̆ is used in this part of the text.  -->
                 <l n="c">kṣetrā<lb n="d9" break="no"/>ṇy etāni sarvvāṇi</l>
                 <l n="d">lokeśāya <lb n="d10"/>nr̥po 'dadat·<g ref="sym:circle-oval-concentric" type="punctuation">.</g></l>
               </lg>

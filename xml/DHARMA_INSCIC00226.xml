@@ -61,14 +61,14 @@
       <body>
          <div type="edition" xml:lang="ocm-Latn" rendition="class:83233 maturity:83213">
             <p>
-                <lb n="1"/><gap reason="lost" extent="unknown" unit="character"/>ḥ kum̃ <unclear>vaniyaya</unclear> loy· bhāva si nr̥pati
+                <lb n="1"/><gap reason="lost" extent="unknown" unit="character"/>ḥ kum̆ <unclear>vaniyaya</unclear> loy· bhāva si nr̥pati
                 <lb n="2"/><gap reason="lost" extent="unknown" unit="character"/><unclear>v</unclear>iḥ yaḥ pauraḥ yogiśvaraḥ bhikṣuka
             </p>
          </div>
          <div type="apparatus">
                <listApp>
                 <app loc="1">
-                    <lem>kum̃</lem>
+                    <lem>kum̆</lem>
                     <rdg source="bib:Griffiths+al2012_01">ku</rdg>
                  </app>
                </listApp>

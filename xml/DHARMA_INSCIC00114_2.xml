@@ -8,7 +8,7 @@
     <teiHeader>
         <fileDesc>
             <titleStmt>
-            	<title>C. 114.2. Text on wall of Phong Nha Cave (980 Śaka)</title>
+            	<title>C. 114.2. Text on wall of Phong Nha Cave (936 Śaka)</title>
             	<respStmt>
             		<resp key="creator">author of digital edition</resp>
             		<persName ref="part:argr">
@@ -55,7 +55,7 @@
          </div>
          <div type="apparatus"/>
          <div type="translation" resp="part:argr">
- 	         <p>Pu Rājasiṅ <gap reason="ellipsis"/> victory descended in <supplied reason="explanation">the year of</supplied> the Śaka king 936. He descended at that time <gap reason="ellipsis"/>.</p>
+ 	         <p><foreign>Pu</foreign> Rājasiṅ <gap reason="ellipsis"/> victory descended in <supplied reason="explanation">the year of</supplied> the Śaka king 936. He descended at that time <gap reason="ellipsis"/>.</p>
          </div>
          <div type="commentary">
 <p>Some words are of uncertain reading or of unknown meaning, and so it isn't possible to propose a coherent translation. Three more illegible lines are observed immediately below this text, but it seems uncertain that they belong to it.</p>

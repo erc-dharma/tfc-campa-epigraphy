@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://raw.githubusercontent.com/erc-dharma/project-documentation/master/schema/latest/DHARMA_Schema.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://raw.githubusercontent.com/erc-dharma/project-documentation/master/schema/latest/DHARMA_Schema.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="https://raw.githubusercontent.com/erc-dharma/project-documentation/master/schema/latest/DHARMA_SQF.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="eng">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+            	<title>C. 114.1. Text on wall of Phong Nha Cave (980 Śaka)</title>
+            	<respStmt>
+            		<resp key="creator">author of digital edition</resp>
+            		<persName ref="part:argr">
+            			<forename>Arlo</forename>
+            			<surname>Griffths</surname>
+            		</persName>
+            	</respStmt>
+            <funder>European Research Council (ERC), grant agreement no 809994</funder></titleStmt>
+        	<publicationStmt>
+        		<authority><ref target="https://dharmalekha.info">DHARMA</ref></authority>
+        		<pubPlace>Paris</pubPlace>
+        		<idno type="filename">DHARMA_INSCIC00114_1.xml</idno>
+        		<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</licence></availability>
+        		<date from="2019" to="2026">2019-2026</date>
+        	</publicationStmt>
+            <sourceDesc>
+                <msDesc><!-- //// NB: the msIdentifier had to be added for validation purposes ///. It will be edited later with the metadata spreadsheet -->
+                    <msIdentifier>
+                        <repository>as per external metadata</repository><!-- don't modify this -->
+                    </msIdentifier>
+                    <msContents><!-- describe the intellectual content of an inscription -->
+                        <summary><!-- //// NOT MANDATORY  ////--></summary> <!-- offers the possibility to give a summary of the inscription's content -->
+                    </msContents>
+                    <physDesc>
+                        <handDesc>
+                            <p/>
+                        </handDesc>
+                    </physDesc>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+         <p>Encoded in TEI/EpiDoc according to the <ref target="https://hal.science/halshs-02888186">DHARMA Encoding Guide for Documentary Editions, version 2</ref></p>
+      </encodingDesc>
+        <revisionDesc>
+            <change who="part:argr" when="2026-12-19">encoded the inscription</change>
+        </revisionDesc>
+    </teiHeader>
+    <text xml:space="preserve">
+      <body>
+         <div type="edition" xml:lang="ocm-Latn" rendition="class:83233 maturity:83211">
+           <p><lb n="1"/>niy· kāla pu-lki yim̆ mah<unclear>n</unclear>ā māk·
+		<lb n="2"/>senāpati liṅyaṅ· vā<unclear>sa</unclear> śīla yāṅ· <unclear reason="eccentric_ductus">pūjāvi</unclear><lb 
+n="3" break="no"/>la <unclear>śaka</unclear> <num value="980">9<unclear>80</unclear></num>
+<lb n="4"/>vulān· <num value="3">3</num></p>
+         </div>
+         <div type="apparatus"/>
+         <div type="translation" resp="part:argr">
+ 	         <p>This is when the price Yiy <gap reason="ellipsis"/> took the general outside the divine stone residence, worship cave: Śaka 980, month 3.</p>
+         </div>
+         <div type="commentary">
+<p>Several words are of uncertain reading or of unknown meaning, and so it isn't possible to propose a coherent translation.</p></div>
+        <div type="bibliography">
+	<!--bibliography encoded as per section §9.4 -->
+           <p>This is the inscription for which an eye-cope was included in <bibl><ptr target="bib:Lesserteur1882-1883_01"/></bibl> as fig. 1. It is edited here from photographs.</p>
+        	<listBibl type="primary">
+		<bibl/>
+			</listBibl>
+          <listBibl type="secondary">
+			<bibl><ptr target="bib:Lesserteur1882-1883_01"/><citedRange unit="figure">1</citedRange></bibl>
+           </listBibl>
+        </div>
+      </body>
+  </text>
+</TEI>

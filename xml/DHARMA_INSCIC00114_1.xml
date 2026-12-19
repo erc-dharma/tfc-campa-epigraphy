@@ -57,10 +57,10 @@ n="3" break="no"/>la <unclear>śaka</unclear> <num value="980">9<unclear>80</unc
          </div>
          <div type="apparatus"/>
          <div type="translation" resp="part:argr">
- 	         <p>This is when the prince Yiy <gap reason="ellipsis"/> took the general outside the residence of Śīla Yāṅ, worship cave: Śaka 980, month 3.</p>
+ 	         <p>This is when the prince Yiy <gap reason="ellipsis"/> <!--took the general outside the residence of--> <supplied reason="explanation">a person named</supplied> Śīla Yāṅ <supplied reason="explanation">literally <q>God Stone</q></supplied>, the worship cave: Śaka 980, month 3.</p>
          </div>
          <div type="commentary">
-<p>Several words are of uncertain reading or of unknown meaning, and so it isn't possible to propose a coherent translation. The words <foreign>śīla yāṅ</foreign> also occur in <ref target="DHARMA_INSCIC00114_3.xml">C. 114.3</ref>, there clearly marked with <foreign>pu</foreign> as being the name of a person.</p></div>
+<p>Some words are of uncertain reading or of unknown meaning, and so it isn't possible to propose a coherent translation. The words <foreign>śīla yāṅ</foreign> also occur in <ref target="DHARMA_INSCIC00114_3.xml">C. 114.3</ref>, there clearly marked with <foreign>pu</foreign> as being the name of a person.</p></div>
         <div type="bibliography">
 	<!--bibliography encoded as per section §9.4 -->
            <p>This is the inscription for which an eye-copy was included in <bibl><ptr target="bib:Lesserteur1882-1883_01"/></bibl> as fig. 1. It is edited here from photographs.</p>
